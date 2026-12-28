@@ -27,3 +27,10 @@ Title = Police Mod SZK
 Author = Danilo1301
 ReleaseData = 1798420149101
 Url = https://github.com/Danilo1301/police-mod-szk
+
+[Item]
+Type = github-gta-mod
+Title = Giroflex VSL
+Author = Danilo1301
+ReleaseData = 1798421161482
+Url = https://github.com/Danilo1301/giroflex-vsl-mobile
