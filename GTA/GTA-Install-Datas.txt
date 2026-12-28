@@ -8,6 +8,13 @@ ReleaseData = 1798427890331
 Url = https://github.com/Danilo1301/static-archives/releases/download/files/com.rockstargames.gtasa_base.zip
 
 [Item]
+Type = data
+Title = Data teste (nao funciona)
+Author = Danilo1301
+ReleaseData = 1798427890331
+Url = https://github.com/Danilo1301/static-archives/releases/download/files/com.rockstargames.gtasa_empty.zip
+
+[Item]
 Type = gta-apk
 Title = APK 2.00 AML 1.4.0 Unprotected
 Author = RusJJ
