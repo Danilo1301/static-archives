@@ -13,3 +13,17 @@ Title = Apk samp testes
 Author = Danilo1301
 ReleaseData = 1798418074579
 Url = https://github.com/Danilo1301/random-files/releases/download/samp-apks/SAMP_Alyn_11.0.apk
+
+[Item]
+Type = github-gta-mod
+Title = MenuSZK
+Author = Danilo1301
+ReleaseData = 1798420149101
+Url = https://github.com/Danilo1301/menu-szk
+
+[Item]
+Type = github-gta-mod
+Title = Police Mod SZK
+Author = Danilo1301
+ReleaseData = 1798420149101
+Url = https://github.com/Danilo1301/police-mod-szk
