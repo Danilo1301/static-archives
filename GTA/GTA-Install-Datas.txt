@@ -2,17 +2,25 @@
 
 [Item]
 Type = data
-Title = Data de testes v1
+Title = Data Base 32/64 bits
 Author = Danilo1301
-ReleaseData = 1798418074579
-Url = https://github.com/Danilo1301/static-archives/releases/download/files/com.rockstargames.gtasa1.zip
+ReleaseData = 1798427890331
+Url = https://github.com/Danilo1301/static-archives/releases/download/files/com.rockstargames.gtasa_base.zip
 
 [Item]
 Type = gta-apk
-Title = Apk samp testes
+Title = APK 2.00 AML 1.4.0 Unprotected
 Author = Danilo1301
-ReleaseData = 1798418074579
-Url = https://github.com/Danilo1301/random-files/releases/download/samp-apks/SAMP_Alyn_11.0.apk
+ReleaseData = 1798427890331
+Url = https://github.com/Danilo1301/static-archives/releases/download/files/GTASA_2.00_AML1.4.0_FLA7.6_Unprotected.apk
+
+[Item]
+Type = gta-apk
+Title = APK 2.10 AML 1.4.0 Unprotected
+Author = Danilo1301
+ReleaseData = 1798427890331
+Url = https://github.com/Danilo1301/static-archives/releases/download/files/GTASA_2.10_AML1.4.0_FLA7.6_CLEO_Unprotected.apk.apk
+
 
 [Item]
 Type = github-gta-mod
