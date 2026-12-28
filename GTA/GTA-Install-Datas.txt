@@ -6,3 +6,10 @@ Title = Data de testes v1
 Author = Danilo1301
 ReleaseData = 1798418074579
 Url = https://github.com/Danilo1301/static-archives/releases/download/files/com.rockstargames.gtasa1.zip
+
+[Item]
+Type = gta-apk
+Title = Apk samp testes
+Author = Danilo1301
+ReleaseData = 1798418074579
+Url = https://github.com/Danilo1301/random-files/releases/download/samp-apks/SAMP_Alyn_11.0.apk
